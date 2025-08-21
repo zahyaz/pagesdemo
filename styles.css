@@ -1,0 +1,82 @@
+body {
+  font-family: "Playfair Display", serif;
+  background: #f5f5f5;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #111;
+  color: #fff;
+  padding: 2rem 0;
+  text-align: center;
+}
+nav {
+  margin-top: 1rem;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.hero {
+  background: url("https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=1500&q=80")
+    center/cover no-repeat;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+.hero h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+.collection {
+  max-width: 1200px;
+  margin: 3rem auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.watch-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+.watch-card:hover {
+  transform: translateY(-8px) scale(1.03);
+}
+.watch-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.watch-card .details {
+  padding: 1.5rem;
+}
+.watch-card h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.3rem;
+}
+.watch-card p {
+  margin: 0 0 1rem 0;
+  color: #555;
+}
+.watch-card .price {
+  font-weight: bold;
+  color: #bfa14a;
+  font-size: 1.1rem;
+}
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+}
